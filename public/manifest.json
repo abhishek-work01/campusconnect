@@ -1,0 +1,15 @@
+{
+  "short_name": "CampusConnect",
+  "name": "CampusConnect - ADTU",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Google_Icon_1.svg/512px-Google_Icon_1.svg.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f9fafb",
+  "background_color": "#111827"
+}
